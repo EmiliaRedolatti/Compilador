@@ -1,0 +1,78 @@
+Identificador 'PROG'		Token: 278		Línea: 1
+Palabra reservada '{'		Token: 273		Línea: 1
+Palabra reservada 'uint'		Token: 275		Línea: 2
+Identificador 'A'		Token: 278		Línea: 2
+Palabra reservada ';'		Token: 268		Línea: 2
+Palabra reservada 'uint'		Token: 275		Línea: 3
+Identificador 'B'		Token: 278		Línea: 3
+Palabra reservada ';'		Token: 268		Línea: 3
+Identificador 'A'		Token: 278		Línea: 4
+Palabra reservada ','		Token: 265		Línea: 4
+Identificador 'B'		Token: 278		Línea: 4
+Palabra reservada '='		Token: 270		Línea: 4
+Identificador '10'		Token: 279		Línea: 4
+Palabra reservada ','		Token: 265		Línea: 4
+Identificador '5'		Token: 279		Línea: 4
+Palabra reservada ';'		Token: 268		Línea: 4
+Palabra reservada 'print'		Token: 289		Línea: 5
+Palabra reservada '('		Token: 263		Línea: 5
+Cadena '"A"'		Token: 277		Línea: 5
+Palabra reservada ')'		Token: 264		Línea: 5
+Palabra reservada ';'		Token: 268		Línea: 5
+Palabra reservada 'print'		Token: 289		Línea: 6
+Palabra reservada '('		Token: 263		Línea: 6
+Identificador 'A'		Token: 278		Línea: 6
+Palabra reservada ')'		Token: 264		Línea: 6
+Palabra reservada ';'		Token: 268		Línea: 6
+Palabra reservada 'print'		Token: 289		Línea: 7
+Palabra reservada '('		Token: 263		Línea: 7
+Cadena '"B"'		Token: 277		Línea: 7
+Palabra reservada ')'		Token: 264		Línea: 7
+Palabra reservada ';'		Token: 268		Línea: 7
+Palabra reservada 'print'		Token: 289		Línea: 8
+Palabra reservada '('		Token: 263		Línea: 8
+Identificador 'B'		Token: 278		Línea: 8
+Palabra reservada ')'		Token: 264		Línea: 8
+Palabra reservada ';'		Token: 268		Línea: 8
+Palabra reservada 'uint'		Token: 275		Línea: 9
+Identificador 'FUNC1'		Token: 278		Línea: 9
+Palabra reservada '('		Token: 263		Línea: 9
+Palabra reservada 'uint'		Token: 275		Línea: 9
+Identificador 'X'		Token: 278		Línea: 9
+Palabra reservada ')'		Token: 264		Línea: 9
+Palabra reservada '{'		Token: 273		Línea: 9
+Palabra reservada 'uint'		Token: 275		Línea: 10
+Identificador 'FUNC2'		Token: 278		Línea: 10
+Palabra reservada '('		Token: 263		Línea: 10
+Palabra reservada 'cv'		Token: 294		Línea: 10
+Palabra reservada 'uint'		Token: 275		Línea: 10
+Identificador 'Y'		Token: 278		Línea: 10
+Palabra reservada ')'		Token: 264		Línea: 10
+Palabra reservada '{'		Token: 273		Línea: 10
+Identificador 'FUNC1'		Token: 278		Línea: 11
+Identificador '.'		Token: 266		Línea: 11
+Identificador 'X'		Token: 278		Línea: 11
+Palabra reservada ':='		Token: 285		Línea: 11
+Identificador 'MAIN'		Token: 278		Línea: 11
+Identificador '.'		Token: 266		Línea: 11
+Identificador 'A'		Token: 278		Línea: 11
+Palabra reservada ';'		Token: 268		Línea: 11
+Identificador 'Y'		Token: 278		Línea: 12
+Palabra reservada ':='		Token: 285		Línea: 12
+Identificador '1'		Token: 279		Línea: 12
+Palabra reservada ';'		Token: 268		Línea: 12
+Palabra reservada 'return'		Token: 290		Línea: 13
+Palabra reservada '('		Token: 263		Línea: 13
+Identificador '0'		Token: 279		Línea: 13
+Palabra reservada ')'		Token: 264		Línea: 13
+Palabra reservada ';'		Token: 268		Línea: 13
+Palabra reservada '}'		Token: 274		Línea: 14
+Palabra reservada ';'		Token: 268		Línea: 14
+Palabra reservada 'return'		Token: 290		Línea: 15
+Palabra reservada '('		Token: 263		Línea: 15
+Identificador '0'		Token: 279		Línea: 15
+Palabra reservada ')'		Token: 264		Línea: 15
+Palabra reservada ';'		Token: 268		Línea: 15
+Palabra reservada '}'		Token: 274		Línea: 16
+Palabra reservada ';'		Token: 268		Línea: 16
+Palabra reservada '}'		Token: 274		Línea: 18

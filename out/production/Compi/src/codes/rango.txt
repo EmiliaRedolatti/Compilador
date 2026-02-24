@@ -1,0 +1,12 @@
+RANGO{
+    ## Constante con primer y ultimo valor dentro del rango ##
+    X := 0UI;
+    Y := 65535UI;
+    Z := -3.40F+38;
+    W := 3.40F+38;
+    ## Constante con primer y ultimo valor dentro del rango ##
+    X := -1UI;
+    Y := 65536UI;
+    Z := -3.41F+38;
+    W := 3.41F+38;
+}

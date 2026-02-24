@@ -1,0 +1,30 @@
+PROG {
+    uint A;
+    uint B;
+    A, B = 10UI, 5UI;
+    print("A");
+    print(A);
+    print("B");
+    print(B);
+
+    uint FUNC1 (uint X){
+
+        uint FUNC2 (cv uint Y){
+            FUNC1.X := 1UI;
+            return(0UI);
+        };
+
+        print("x");
+        print(X);
+        uint R;
+        R := FUNC2(2UI -> Y);
+        print("x - post FUNC2");
+        print(X);
+        return(0UI);
+    };
+
+    print("A");
+    print(A);
+    print("B");
+    print(B);
+}

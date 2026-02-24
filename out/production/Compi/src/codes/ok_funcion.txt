@@ -1,0 +1,11 @@
+PROG {
+    uint SUMAR(uint A, uint B){
+        uint RESULTADO;
+        RESULTADO := A + B;
+        return(RESULTADO);
+    };
+    uint X, Y;
+    X := 3UI;
+    Y := 4UI;
+    SUMAR(trunc(-1.) -> A, Y -> B);
+}

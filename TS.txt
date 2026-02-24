@@ -1,0 +1,73 @@
+------TABLA DE SÍMBOLOS------
+Símbolo: X:MAIN:FUNC1
+	-> uso: nombre parametro
+	-> pasaje: CVR
+	-> tipo: uint
+	-> cantidad: 1
+-----------------------------
+Símbolo: "B"
+	-> uso: cadena
+	-> tipo: String
+	-> cantidad: 1
+-----------------------------
+Símbolo: "A"
+	-> uso: cadena
+	-> tipo: String
+	-> cantidad: 1
+-----------------------------
+Símbolo: B:MAIN
+	-> uso: nombre variable
+	-> tipo: identificador
+	-> cantidad: 1
+-----------------------------
+Símbolo: FUNC1
+	-> tipo: identificador
+	-> cantidad: 1
+-----------------------------
+Símbolo: 0
+	-> tipo: uint
+	-> cantidad: 1
+-----------------------------
+Símbolo: 1
+	-> tipo: uint
+	-> cantidad: 1
+-----------------------------
+Símbolo: A:MAIN
+	-> uso: nombre variable
+	-> tipo: identificador
+	-> cantidad: 1
+-----------------------------
+Símbolo: FUNC2:MAIN:FUNC1
+	-> uso: nombre funcion
+	-> tipo: identificador
+	-> cantidad parametros: 1
+	-> cantidad: 1
+-----------------------------
+Símbolo: 5
+	-> tipo: uint
+	-> cantidad: 1
+-----------------------------
+Símbolo: Y:MAIN:FUNC1:FUNC2
+	-> uso: nombre parametro
+	-> pasaje: CV
+	-> tipo: uint
+	-> cantidad: 1
+-----------------------------
+Símbolo: MAIN
+	-> tipo: identificador
+	-> cantidad: 1
+-----------------------------
+Símbolo: FUNC1:MAIN
+	-> uso: nombre funcion
+	-> tipo: identificador
+	-> cantidad parametros: 1
+	-> cantidad: 1
+-----------------------------
+Símbolo: PROG
+	-> tipo: identificador
+	-> cantidad: 1
+-----------------------------
+Símbolo: 10
+	-> tipo: uint
+	-> cantidad: 1
+-----------------------------

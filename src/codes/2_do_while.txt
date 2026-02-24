@@ -1,0 +1,8 @@
+PROG{
+    uint A;
+    A := 0UI;
+    do{
+        A := A + 1UI;
+        print(A);
+    } while (A <= 5UI);
+}

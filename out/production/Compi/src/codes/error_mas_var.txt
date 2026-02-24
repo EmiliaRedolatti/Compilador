@@ -1,0 +1,3 @@
+PROG{
+    X, Y, Z, G = 1UI, 2UI;
+}

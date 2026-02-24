@@ -1,0 +1,5 @@
+PROG {
+    (uint N) { N:= 8UI; print(N); } (5UI);
+    (uint S) { S:= 8UI; print(S); } (6UI);
+    print(N);
+}

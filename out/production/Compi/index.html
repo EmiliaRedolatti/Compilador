@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Compilador WASM en Pantalla</title>
+    <meta charset="UTF-8">
+    <script src="https://unpkg.com/wabt@1.0.32/index.js"></script>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+
+        /* Estilo para simular una consola */
+        #pantalla-consola {
+            background-color: #1e1e1e;
+            color: #00ff00; /* Texto verde hacker */
+            font-family: 'Courier New', Courier, monospace;
+            padding: 15px;
+            border-radius: 8px;
+            height: 300px;
+            overflow-y: auto; /* Scroll si hay mucho texto */
+            border: 2px solid #333;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .log-line { margin: 5px 0; border-bottom: 1px solid #333; padding-bottom: 2px; }
+        .error-line { color: #ff4444; font-weight: bold; }
+        .titulo { color: #61dafb; font-weight: bold; }
+    </style>
+</head>
+<body>
+<h1>Ejecución de WebAssembly</h1>
+<p>Salida del programa en tiempo real:</p>
+
+<div id="pantalla-consola"></div>
+
+<script>
+    function escribirEnPantalla(mensaje, esError = false) {
+    const pantalla = document.getElementById('pantalla-consola');
+    const linea = document.createElement('div');
+    linea.className = esError ? 'log-line error-line' : 'log-line';
+    linea.innerText = `> ${mensaje}`;
+    pantalla.appendChild(linea);
+    pantalla.scrollTop = pantalla.scrollHeight;
+}
+
+    // Cargar el .wat generado por tu compilador
+    async function cargarWat() {
+        const resp = await fetch("programa.wat");  // <-- tu archivo real
+        return await resp.text();
+    }
+
+    async function ejecutarWasm() {
+        escribirEnPantalla("Cargando .wat real...");
+        const codigoWat = await cargarWat();   // <-- tu WAT real
+
+        const wabt = await WabtModule();
+        const wasmModule = wabt.parseWat("prog.wat", codigoWat);
+        const { buffer } = wasmModule.toBinary({});
+
+        const importObject = {
+            console: {
+                log: (ptr, unused) => {
+                    const bytes = new Uint8Array(importObject.js.mem.buffer, ptr);
+                    let s = "";
+
+                    // Leer hasta encontrar byte 0 o fin de memoria
+                    for (let i = 0; i < bytes.length && bytes[i] !== 0; i++) {
+                        s += String.fromCharCode(bytes[i]);
+                    }
+
+                    escribirEnPantalla(`[WASM ERROR] ${s}`);
+                }
+            },
+            js: {
+                mem: new WebAssembly.Memory({ initial: 1 })
+            },
+            env: {
+                console_log: x => escribirEnPantalla(`[console_log] ${x}`),
+                exit: ()=> escribirEnPantalla("[EXIT]", true)
+            }
+        };
+
+        const { instance } = await WebAssembly.instantiate(buffer, importObject);
+
+        escribirEnPantalla("Ejecutando main...");
+        instance.exports.main();
+        escribirEnPantalla(`Programa ejecutado exitosamente`);
+    }
+
+    ejecutarWasm();
+
+</script>
+
+</body>
+</html>

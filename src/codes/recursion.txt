@@ -1,0 +1,9 @@
+PROG {
+	uint A;
+    uint FUNC1(cv uint P)
+    {
+    	A := FUNC1(2UI->P);
+      	return(A);
+   	};
+   	A := FUNC1(1UI->P);
+}

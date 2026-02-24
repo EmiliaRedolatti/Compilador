@@ -1,0 +1,13 @@
+PROG {
+	uint A;
+    A = 10UI;
+    if (A > 5UI) { 
+        print("OK"); 
+    } endif;
+
+	if (3UI + 2UI < 5UI) { 
+        print("Rama then"); 
+    } else{
+		print("Rama else");
+	} endif;
+}

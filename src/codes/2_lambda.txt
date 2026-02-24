@@ -1,0 +1,3 @@
+PROG {
+   (uint N) { print(N); } (5UI);
+}

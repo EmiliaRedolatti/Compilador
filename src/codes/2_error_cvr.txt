@@ -1,0 +1,8 @@
+PROG {
+    uint S;
+    uint FUNC1 (uint A){
+        A := 1UI;
+        return(A);
+    };
+    S := FUNC1(1UI + 1UI -> A);
+}

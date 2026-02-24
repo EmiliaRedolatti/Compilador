@@ -1,0 +1,4 @@
+PROG {
+    uint S;
+    S := 65535UI + 1UI;
+}

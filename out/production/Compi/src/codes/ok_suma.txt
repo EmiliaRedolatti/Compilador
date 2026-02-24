@@ -1,0 +1,7 @@
+PROG {
+    uint X, Y, Z;
+    X := 5UI;
+    Y := 10UI;
+    Z := X + Y;
+    print("Suma completada");
+}

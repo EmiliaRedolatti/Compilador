@@ -1,0 +1,31 @@
+PROG{
+    W := 0.0;
+    X, Y = 1UI, 2UI, 3UI;
+    print("Hola Mundo");
+    uint FUNC1 ( uint Y )
+    {
+        X, Y = 1UI, 2UI;
+        print(A+ 1.0*B);
+        return (Y);
+    };
+
+    FUNC1(X -> Y);
+
+    uint UN%, D%S;
+    if ( X < Y ) {
+        UN% := 1.0;
+    } else {
+        D%S := 3.0;
+    } endif;
+
+    do {
+        UN% := UN% + 1.1;
+    } while (UN% < 3.3);
+
+    uint FUNC2 (cv uint TR3S, uint C4)
+    {
+        print("Hola Mundo!");
+        return (TRES);
+    };
+    FUNC1.X := 2UI;
+}

@@ -1,0 +1,18 @@
+PROG {
+    uint A;
+    uint B;
+    A, B = 10UI, 5UI;
+    print("A");
+    print(A);
+    print("B");
+    print(B);
+    uint FUNC1 (uint X){
+        uint FUNC2 (cv uint Y){
+            FUNC1.X := MAIN.A;
+            Y := 1UI;
+            return(0UI);
+        };
+        return(0UI);
+    };
+
+}

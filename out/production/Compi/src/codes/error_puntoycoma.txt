@@ -1,0 +1,4 @@
+PROG {
+    uint X;
+    X := 5UI
+}

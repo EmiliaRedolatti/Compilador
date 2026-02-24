@@ -1,0 +1,10 @@
+PROG {
+    uint FUNC1 (cv uint A){
+        A := 1UI;
+        return(A);
+    };
+    uint FUNC1 (cv uint A){
+        A := 1UI;
+        return(A);
+    };
+}

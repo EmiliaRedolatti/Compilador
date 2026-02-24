@@ -1,0 +1,9 @@
+PROG {
+    uint X;
+    X := 2UI;
+    if (X > 0UI) {
+        print("Positivo");
+    } else {
+        print("Negativo");
+    } endif;
+}

@@ -1,0 +1,15 @@
+PROG {
+    uint X, Y;
+    uint FUNC1 (cv uint A){
+        A := 1UI;
+        return(A);
+    };
+    uint FUNC2 (cv uint A){
+        A := 1UI;
+        return(A);
+    };
+    X := FUNC1(X -> A);
+    Y := FUNC2(Y -> A);
+    print(X);
+    print(Y);
+}

@@ -1,0 +1,6 @@
+# Ignorar script local de compilación
+AnalizadorSintactico/build.bat
+AnalizadorSintactico/build.sh
+# Configuración de IDEs y editores
+.vscode/
+.idea/

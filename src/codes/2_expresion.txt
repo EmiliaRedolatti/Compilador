@@ -1,0 +1,6 @@
+PROG {
+    uint S, A , C, D;
+    S, A, C, D = 1UI, 3UI, 2UI, 10UI;
+    S := S + A * C - D / 2UI;
+    print(S);
+}

@@ -1,0 +1,7 @@
+PROG {
+    uint X;
+    X := 0UI;
+    do {
+        X := X + 1UI;
+    }  (X < 5UI);
+}

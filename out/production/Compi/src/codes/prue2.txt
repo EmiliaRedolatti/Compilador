@@ -1,0 +1,34 @@
+P{
+    ID.FI := 7UI;
+    uint ID;
+    ID(X->Y);
+    Z := 3.41F+3;
+    W := 3.41F+3;
+    M := 8.U;
+
+    ## Func anidadas ##
+    uint SUMAR(uint A, uint B){
+            uint RESULTADO;
+            RESULTADO := A + B;
+            uint RESTAR(uint A, uint B){
+                    uint RESULTADO;
+                    SUMAR.R := A + B;
+                    return(RESULTADO);
+                    };
+            return(RESULTADO);
+            };
+
+    ## Asign Mult ##
+    A, B, C, D = 1UI, 2UI, 3UI, 4UI, 5UI;
+    uint A;
+        uint RESTAR(cv uint A, uint B){
+            uint RESULTADO;
+            R := A + B;
+            uint C;
+            uint SUMAR(uint R) {
+                    RESTAR.C := 1UI;
+                    return(R);
+            };
+            return(RESULTADO);
+        };
+}

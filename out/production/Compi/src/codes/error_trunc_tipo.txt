@@ -1,0 +1,3 @@
+PROG {
+    SUMAR(trunc(5UI) -> A, Y -> B);
+}

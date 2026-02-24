@@ -1,0 +1,8 @@
+PROG {
+    uint S;
+    uint FUNC1 (uint A){
+        A := .6;
+        return(A);
+    };
+    S := FUNC1(trunc(1.0)->A);
+}

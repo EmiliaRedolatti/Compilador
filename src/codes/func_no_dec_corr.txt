@@ -1,0 +1,14 @@
+PROG {
+    uint A;
+    uint B;
+    A, B = 10UI, 5UI;
+    uint R(uint U) {
+        R := 1UI;
+        uint F(uint Y) {
+            Y:= 4UI;
+            return(Y);
+        };
+        return(R);
+    };
+    B := F(A->Y);
+}

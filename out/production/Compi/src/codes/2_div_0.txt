@@ -1,0 +1,4 @@
+PROG {
+    uint S;
+    S := 2UI / 0UI;
+}

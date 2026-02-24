@@ -1,0 +1,21 @@
+PROG {
+    uint A;
+    uint B;
+    uint RESULTADO;
+    A, B = 10UI, 5UI, 0UI;
+    print("A");
+    print(A);
+    print("B");
+    print(B);
+    uint SUMA (cv uint X, uint Y){
+        Y := X + Y;
+        return(Y);
+    };
+    RESULTADO := SUMA(trunc(1.0) -> X, A -> Y);
+    print("Resultado");
+    print(RESULTADO);
+    print("A");
+    print(A);
+    print("B");
+    print(B);
+}
